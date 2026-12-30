@@ -1,0 +1,19 @@
+# Secrets & local environment files (NEVER commit!)
+.env
+.env.*
+!.env.example
+
+# Dependencies & build output
+node_modules/
+dist/
+dist-ssr/
+
+# Test / browser artifacts
+test-results/
+playwright-report/
+coverage/
+
+# Logs & OS noise
+*.log
+.DS_Store
+Thumbs.db
